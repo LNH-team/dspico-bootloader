@@ -100,6 +100,7 @@ $(ROM): arm9 arm7
 		-b $(GAME_ICON) "$(GAME_FULL_TITLE)" \
 		$(NDSTOOL_ARGS) \
 		-n 1623 1 -n1 2296 24 \
+		-z 80040006h -u 00030011 -a 00000010 \
 		-g DSPI
 
 sdimage:
